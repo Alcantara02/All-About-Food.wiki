@@ -2,7 +2,7 @@ Pinoy cuisine is a fusion of Asian and western cuisine that is deeply connected 
 
 So what makes Pinoy Recipes so Unique?
 
-Pinoy food and cuisine captures the culture, and essence of being a Filipino, food is the main attraction of any festival and celebration, also one can argue that Filipino recipes are combination of western concepts and eastern traditions. You can find many variations of Pinoy ulam recipes from Chinese, Spanish, and American cuisine.
+Pinoy food and cuisine captures the culture, and essence of being a Filipino, food is the main attraction of any festival and celebration, also one can argue that Filipino recipes are combination of western concepts and eastern traditions. You can find many variations of [Pinoy Ulam Recipe](https://www.ajinomoto.com.ph/ulam-pinoy-recipe/) from Chinese, Spanish, and American cuisine.
 
 This started in the 11th century where chinese traders went in to the Philippines for the purpose of trading their textiles and ceramics, but one thing that they also brought with them is their cookinf techniques and some dishes such as noodles, spring rolls and steamed dishes. Now onto 16th century where the Spanish colonized the Philippines and introduced the catholic religion to the locals, they also indtroduced a wide collection of flavors and spices. Fried rice actually came from Spain, which became a staple in every Filipino breakfst dishes.
 
